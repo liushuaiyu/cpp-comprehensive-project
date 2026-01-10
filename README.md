@@ -7,12 +7,23 @@
 ```
 ├── bits/                  # 位操作库
 ├── cpp_a/                 # C++基础语法演示
-│   ├── composite_types_demo/     # 复合类型演示
-│   ├── control_structures_demo/  # 控制结构演示
+│   ├── advanced_class_demo/       # 高级类特性演示
+│   ├── composite_types_demo/      # 复合类型演示
+│   ├── control_structures_demo/   # 控制结构演示
 │   ├── data_types_operators_demo/ # 数据类型和运算符演示
-│   ├── functions_demo/           # 函数演示
-│   ├── io_file_demo/             # 输入输出与文件演示
-│   └── object_class_demo/        # 对象和类演示
+│   ├── exception_handling_demo/   # 异常处理演示
+│   ├── friendship_demo/           # 友元关系演示
+│   ├── functions_demo/            # 函数演示
+│   ├── generic_programming_demo/  # 泛型编程演示
+│   ├── io_file_demo/              # 输入输出与文件演示
+│   ├── namespaces_scope_demo/     # 命名空间和作用域演示
+│   ├── object_class_demo/         # 对象和类演示
+│   ├── operator_overloading_demo/ # 运算符重载演示
+│   ├── pointers_references_demo/  # 指针和引用演示
+│   ├── preprocessor_macros_demo/  # 预处理器和宏演示
+│   ├── smart_ptr_demo/            # 智能指针演示
+│   ├── standard_library_demo/     # 标准库演示
+│   └── template_metaprogramming_demo/ # 模板元编程基础演示
 ├── design_patterns/       # 设计模式实现
 └── util/                  # 实用工具库
     ├── test/              # 测试文件
@@ -27,12 +38,23 @@
 
 这部分包含了C++基础语法的详细演示，使用C++20标准编写，适合初学者学习和参考：
 
+- **高级类特性演示**: 演示C++20新特性、委托构造、继承控制、移动语义等高级类功能
 - **复合类型演示**: 展示数组、字符串、结构体、联合体、枚举等复合数据类型的使用
 - **控制结构演示**: 演示条件语句、循环语句、跳转语句等控制结构
 - **数据类型和运算符演示**: 展示基本数据类型和各种运算符的使用
+- **异常处理演示**: 演示异常的抛出、捕获和处理机制
+- **友元关系演示**: 演示友元函数和友元类的使用，实现受控的封装
 - **函数演示**: 演示基础函数、模板函数、lambda表达式、函数对象等
+- **泛型编程演示**: 演示模板函数、模板类、类型推导等泛型编程特性
 - **输入输出与文件演示**: 演示标准I/O、字符串流、文件操作、文件系统等
+- **命名空间和作用域演示**: 演示命名空间的定义、使用和作用域规则
 - **对象和类演示**: 演示封装、继承、多态、模板类、智能指针等面向对象特性
+- **运算符重载演示**: 演示算术、关系、赋值、流等运算符的重载，使自定义类型具有内置类型的操作语义
+- **指针和引用演示**: 演示指针、引用、指针数组、数组指针等复杂指针操作
+- **预处理器和宏演示**: 演示预处理器指令、宏定义、条件编译等
+- **智能指针演示**: 演示unique_ptr、shared_ptr、weak_ptr等智能指针的使用
+- **标准库演示**: 演示STL容器、算法、迭代器、函数对象等标准库特性
+- **模板元编程基础演示**: 演示模板特化、类型特征、编译时计算等模板元编程技术
 
 ### 2. 设计模式实现 (design_patterns/)
 
@@ -67,7 +89,20 @@
 
 ### 编译命令
 
-在项目根目录下，进入相应的子目录，使用以下命令编译：
+每个演示目录下都提供了便捷的编译脚本，可以直接运行：
+
+```bash
+# Windows
+# 进入演示目录后执行
+.\compile.bat
+
+# Linux/macOS
+# 进入演示目录后执行
+chmod +x compile.sh
+./compile.sh
+```
+
+也可以使用手动编译命令：
 
 ```bash
 # 例如，编译cpp_a/functions_demo示例
@@ -82,7 +117,7 @@ g++ -o singleton singleton.cpp -std=c++17
 
 ### 运行命令
 
-编译成功后，直接运行生成的可执行文件：
+使用编译脚本时，编译成功后会自动运行程序。手动编译成功后，直接运行生成的可执行文件：
 
 ```bash
 # Windows
@@ -107,10 +142,21 @@ g++ -o singleton singleton.cpp -std=c++17
 2. **控制结构** (control_structures_demo)
 3. **复合类型** (composite_types_demo)
 4. **函数** (functions_demo)
-5. **对象和类** (object_class_demo)
-6. **输入输出与文件** (io_file_demo)
-7. **设计模式** (design_patterns/)
-8. **实用工具库** (util/)
+5. **指针和引用** (pointers_references_demo)
+6. **预处理器和宏** (preprocessor_macros_demo)
+7. **命名空间和作用域** (namespaces_scope_demo)
+8. **对象和类** (object_class_demo)
+9. **高级类特性** (advanced_class_demo)
+10. **运算符重载** (operator_overloading_demo)
+11. **泛型编程** (generic_programming_demo)
+12. **智能指针** (smart_ptr_demo)
+13. **异常处理** (exception_handling_demo)
+14. **友元关系** (friendship_demo)
+15. **输入输出与文件** (io_file_demo)
+16. **标准库** (standard_library_demo)
+17. **模板元编程基础** (template_metaprogramming_demo)
+18. **设计模式** (design_patterns/)
+19. **实用工具库** (util/)
 
 ## 贡献指南
 
