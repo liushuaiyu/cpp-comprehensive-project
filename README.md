@@ -10,12 +10,16 @@
 │   ├── advanced_class_demo/       # 高级类特性演示
 │   ├── composite_types_demo/      # 复合类型演示
 │   ├── control_structures_demo/   # 控制结构演示
+│   ├── cpp11_features_demo/       # C++11特性演示
+│   ├── cpp17_features_demo/       # C++17特性演示
+│   ├── cpp20_features_demo/       # C++20特性演示
 │   ├── data_types_operators_demo/ # 数据类型和运算符演示
 │   ├── exception_handling_demo/   # 异常处理演示
 │   ├── friendship_demo/           # 友元关系演示
 │   ├── functions_demo/            # 函数演示
 │   ├── generic_programming_demo/  # 泛型编程演示
 │   ├── io_file_demo/              # 输入输出与文件演示
+│   ├── modern_cpp_features_demo/  # 现代C++特性演示
 │   ├── namespaces_scope_demo/     # 命名空间和作用域演示
 │   ├── object_class_demo/         # 对象和类演示
 │   ├── operator_overloading_demo/ # 运算符重载演示
@@ -24,7 +28,20 @@
 │   ├── smart_ptr_demo/            # 智能指针演示
 │   ├── standard_library_demo/     # 标准库演示
 │   └── template_metaprogramming_demo/ # 模板元编程基础演示
+├── cpp_h/                 # C++高级特性与Linux编程
+│   ├── advanced_features/         # 高级特性与优化演示
+│   ├── filesystem_io/             # 文件系统IO演示
+│   ├── generic_programming/       # C++20泛型编程演示
+│   ├── linux_system_programming/  # Linux系统编程演示
+│   ├── memory_management/         # 内存管理演示
+│   ├── network_programming/       # 网络编程演示
+│   ├── process_management/        # 进程管理演示
+│   ├── rust_style_memory_safety/  # Rust风格内存安全演示
+│   ├── security_programming/      # 安全编程演示
+│   ├── signal_processing/         # 信号处理演示
+│   └── thread_concurrency/        # 线程并发演示
 ├── design_patterns/       # 设计模式实现
+├── linux_advanced_cpp_guide.md    # Linux高级C++编程指南
 └── util/                  # 实用工具库
     ├── test/              # 测试文件
     ├── bitsbuffer.cpp     # 位缓冲器实现
@@ -41,12 +58,16 @@
 - **高级类特性演示**: 演示C++20新特性、委托构造、继承控制、移动语义等高级类功能
 - **复合类型演示**: 展示数组、字符串、结构体、联合体、枚举等复合数据类型的使用
 - **控制结构演示**: 演示条件语句、循环语句、跳转语句等控制结构
+- **C++11特性演示**: 演示auto、range-based for、nullptr、智能指针、lambda表达式等C++11特性
+- **C++17特性演示**: 演示结构化绑定、if constexpr、filesystem、string_view、optional等C++17特性
+- **C++20特性演示**: 演示concepts、requires表达式、ranges、coroutines、consteval等C++20特性
 - **数据类型和运算符演示**: 展示基本数据类型和各种运算符的使用
 - **异常处理演示**: 演示异常的抛出、捕获和处理机制
 - **友元关系演示**: 演示友元函数和友元类的使用，实现受控的封装
 - **函数演示**: 演示基础函数、模板函数、lambda表达式、函数对象等
 - **泛型编程演示**: 演示模板函数、模板类、类型推导等泛型编程特性
 - **输入输出与文件演示**: 演示标准I/O、字符串流、文件操作、文件系统等
+- **现代C++特性演示**: 演示现代C++的核心特性和最佳实践
 - **命名空间和作用域演示**: 演示命名空间的定义、使用和作用域规则
 - **对象和类演示**: 演示封装、继承、多态、模板类、智能指针等面向对象特性
 - **运算符重载演示**: 演示算术、关系、赋值、流等运算符的重载，使自定义类型具有内置类型的操作语义
@@ -56,7 +77,23 @@
 - **标准库演示**: 演示STL容器、算法、迭代器、函数对象等标准库特性
 - **模板元编程基础演示**: 演示模板特化、类型特征、编译时计算等模板元编程技术
 
-### 2. 设计模式实现 (design_patterns/)
+### 2. 高级特性与Linux编程 (cpp_h/)
+
+这部分包含了C++高级特性和Linux系统编程的演示，适合有一定C++基础的开发者学习和参考：
+
+- **高级特性与优化演示**: 演示性能优化、编译器特性、链接和加载、多进程等高级特性
+- **文件系统IO演示**: 演示文件系统操作、目录遍历、文件属性管理等
+- **C++20泛型编程演示**: 演示concepts、requires表达式、可变参数模板、模板元编程等C++20泛型编程特性
+- **Linux系统编程演示**: 演示Linux系统调用、进程管理、信号处理等
+- **内存管理演示**: 演示内存分配、内存池、内存安全等
+- **网络编程演示**: 演示TCP/UDP服务器客户端、I/O复用、异步IO等网络编程技术
+- **进程管理演示**: 演示进程创建、进程间通信、进程同步等
+- **Rust风格内存安全演示**: 演示在C++20中实现类似Rust的内存安全机制
+- **安全编程演示**: 演示安全编程实践、漏洞防护、系统安全机制等
+- **信号处理演示**: 演示信号捕获、信号屏蔽、实时信号等
+- **线程并发演示**: 演示线程创建、线程同步、并发数据结构等
+
+### 3. 设计模式实现 (design_patterns/)
 
 这部分包含了多种设计模式的C++实现，每种设计模式都有详细的注释和示例：
 
@@ -64,7 +101,7 @@
 - **结构型模式**: 适配器模式、桥接模式、组合模式、装饰器模式、外观模式、享元模式、代理模式
 - **行为型模式**: 责任链模式、命令模式、解释器模式、迭代器模式、中介者模式、备忘录模式、观察者模式、状态模式、策略模式、模板方法模式、访问者模式
 
-### 3. 实用工具库 (util/)
+### 4. 实用工具库 (util/)
 
 这部分包含了一些实用的工具库和实现：
 
